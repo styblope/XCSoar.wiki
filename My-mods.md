@@ -1,8 +1,6 @@
 This is a list of my custom mods and potential PRs
 
-#### Make the Frequency setting buttons in Alternates Dialog more compact
-
-styblope@9100f560149ee18371c27c65dec5f876d74e7916
+#### Compact Frequency setting buttons in Alternates Dialog [9100f56](https://github.com/styblope/XCSoar/commit/9100f560149ee18371c27c65dec5f876d74e7916)
 
 The default frequency setting buttons are way too big on a small display.
 
