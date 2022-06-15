@@ -1,6 +1,6 @@
 This is a list of my custom mods and potential PRs
 
-#### Compact Frequency setting buttons in Alternates Dialog [9100f56](https://github.com/styblope/XCSoar/commit/9100f560149ee18371c27c65dec5f876d74e7916)
+### Compact Frequency setting buttons in Alternates Dialog [9100f56](https://github.com/styblope/XCSoar/commit/9100f560149ee18371c27c65dec5f876d74e7916)
 
 The default frequency setting buttons are way too big on a small display.
 
@@ -8,3 +8,6 @@ The default frequency setting buttons are way too big on a small display.
 ==>
 <img src="https://user-images.githubusercontent.com/1809272/173770657-5040c966-fc19-4309-a3ec-76c973622991.jpg" width="250"/>
 
+### Show complementary RWY direction [2dbbccb](https://github.com/styblope/XCSoar/commit/2dbbccb22483df728c35fc2f81ab39c886c1d588)
+
+<img src="https://user-images.githubusercontent.com/1809272/173790049-2c058697-0d67-4864-933f-b299a700543f.png" width=250 />
