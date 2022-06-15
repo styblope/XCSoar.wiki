@@ -1,0 +1,9 @@
+This is a list of my custom mods and potential PRs
+
+#### Make the Frequency setting buttons in Alternates Dialog more compact styblope@9100f560149ee18371c27c65dec5f876d74e7916
+The default frequency setting buttons are way too big on a small display.
+
+<img src="https://user-images.githubusercontent.com/1809272/173770639-e678ae10-9e73-4d75-b4d9-d5fd94875865.jpg" width="250"/>
+==>
+<img src="https://user-images.githubusercontent.com/1809272/173770657-5040c966-fc19-4309-a3ec-76c973622991.jpg" width="250"/>
+
