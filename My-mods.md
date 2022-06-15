@@ -14,3 +14,8 @@ The default frequency setting buttons are way too big on a small display.
 
 ## Unclutter WeeGlide IGC file upload result dialog [bff4b14](https://github.com/styblope/XCSoar/commit/bff4b14a767b22454119c12bf4f7a9dbef845cd0)
 
+Use only base filename rather than full path for better fit in the IGC file upload result dialog pane. Full path doesn't provide much additional merit in this context.
+
+<img src="https://user-images.githubusercontent.com/1809272/173799672-aad32ed8-3d2c-4e25-826c-1e9430d602b4.png" width=250 />
+
+
