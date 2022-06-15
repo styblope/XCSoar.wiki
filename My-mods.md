@@ -11,3 +11,6 @@ The default frequency setting buttons are way too big on a small display.
 ## Show complementary RWY direction [2dbbccb](https://github.com/styblope/XCSoar/commit/2dbbccb22483df728c35fc2f81ab39c886c1d588)
 
 <img src="https://user-images.githubusercontent.com/1809272/173790049-2c058697-0d67-4864-933f-b299a700543f.png" width=250 />
+
+## Unclutter WeeGlide IGC file upload result dialog [bff4b14](https://github.com/styblope/XCSoar/commit/bff4b14a767b22454119c12bf4f7a9dbef845cd0)
+
