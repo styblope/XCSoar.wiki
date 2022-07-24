@@ -18,5 +18,9 @@ Use only base filename rather than full path for better fit in the IGC file uplo
 
 <img src="https://user-images.githubusercontent.com/1809272/173799672-aad32ed8-3d2c-4e25-826c-1e9430d602b4.png" width=250 />
 
+## Show current MC value in next/final waypoint altitude difference/required infoboxes [1486932](https://github.com/styblope/XCSoar/commit/1486932ac3b273e16cd35becafc61fceab52fb5f)
 
+A reminder of the MC value based on which the altitude calculations are made.
+
+<img src="https://user-images.githubusercontent.com/1809272/180658109-ef6499e3-ebff-4627-805d-a810c121faa7.png" width=250 />
 
